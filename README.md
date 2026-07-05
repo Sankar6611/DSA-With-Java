@@ -27,11 +27,11 @@ The primary goal of this repository is to strengthen problem-solving skills and 
 
 # 🎯 Goals
 
-- Master Data Structures & Algorithms
-- Improve logical and analytical thinking
-- Build strong problem-solving skills
-- Prepare for Coding Interviews
-- Practice LeetCode consistently
+- Master Data Structures & Algorithms.
+- Improve logical and analytical thinking.
+- Build strong problem-solving skills.
+- Prepare for Coding Interviews.
+- Practice LeetCode consistently.
 - Learn optimized approaches
 - Maintain coding consistency
 
