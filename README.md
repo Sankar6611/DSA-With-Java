@@ -32,8 +32,8 @@ The primary goal of this repository is to strengthen problem-solving skills and 
 - Build strong problem-solving skills.
 - Prepare for Coding Interviews.
 - Practice LeetCode consistently.
-- Learn optimized approaches
-- Maintain coding consistency
+- Learn optimized approaches.
+- Maintain coding consistency.
 
 ---
 
