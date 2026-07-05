@@ -13,7 +13,7 @@
 
 ---
 
-# 📖 About
+# 📖 About:
 
 Welcome to my **DSA with Java** repository!
 
