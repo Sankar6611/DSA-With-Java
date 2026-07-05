@@ -201,9 +201,9 @@ Suggestions, improvements, and discussions are always welcome.
 
 **Boyina Sankar**
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: https://linkedin.com/in/yourprofile
-- LeetCode: https://leetcode.com/yourusername
+- GitHub: https://github.com/Sankar6611
+- LinkedIn: https://linkedin.com/in/boyina-sankar/
+- LeetCode: https://leetcode.com/FdxuquLmaE
 
 ---
 
